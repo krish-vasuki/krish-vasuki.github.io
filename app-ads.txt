@@ -1,0 +1,3 @@
+# Arrowind Puzzle (com.vayuwebsolution.arrowind) - VAYU WEB SOLUTIONS
+google.com, pub-4282205684451795, DIRECT, f08c47fec0942fa0
+unity3d.com, 13470012527350, DIRECT, 96cabb5fbdde37a7
